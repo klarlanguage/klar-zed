@@ -16,8 +16,8 @@ rev = "daa861df389217fa8daee2dbfb5d217dcc9840e2"
 
 [grammars.klon]
 repository = "https://github.com/klarlanguage/tree-sitter-klon"
-rev = "30e9075460f0ccd499cb9f58311c17bd20df6a91"
+rev = "4010d7a26def9087db346b207bbeefd60d23daf1"
 
 [grammars.glaslock]
 repository = "https://github.com/klarlanguage/tree-sitter-glaslock"
-rev = "cebe9d972a3b4d48c77ac140f8aa06863d03d7e3"
+rev = "4c888a240d24e1ff9598677b4fa8f6c10b73d618"

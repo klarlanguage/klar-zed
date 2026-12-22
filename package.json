@@ -3,6 +3,6 @@
         "update-repos": "bun run ./scripts/updateGrammars.ts"
     },
     "devDependencies": {
-        "@types/bun": "^1.4.3"
+        "@types/bun": "^1.5.0"
     }
 }
